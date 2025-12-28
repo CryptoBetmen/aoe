@@ -66,5 +66,5 @@ To run tests, run the following command
 
 ## Authors
 
-- [@4ndrei](https://github.com/andrei-samokish)
-- [@ThomasAqu1nas](https://github.com/ThomasAqu1nas)
+-(https://github.com/CryptoBetmen)
+
